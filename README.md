@@ -32,6 +32,9 @@ The repository includes four representative tasks illustrating the framework:
 
 ## Dependencies
 
-- Python 3.10
-- Gurobipy (install via `pip install gurobipy`; a valid Gurobi license is required; https://www.gurobi.com/resources/faq/gurobipy)
-- Shapely (https://shapely.readthedocs.io/en/stable/manual.html)
+- Python 3.13.9
+- Gurobipy 14.0.0 (install via `pip install gurobipy`; a valid Gurobi license is required; https://www.gurobi.com/resources/faq/gurobipy)
+- Shapely 2.2.0 (https://shapely.readthedocs.io/en/stable/manual.html)
+- scipy 1.8.1
+- matplotlib 3.11.2
+- numpy 2.2.6
